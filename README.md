@@ -63,6 +63,9 @@ immediately:
 
 ```
 AdvancedHumanAutoTyper.au3 /target "Notepad" /text "Hello from agent" /speed 120 /error 2 /background 0 /start
+;or if compiled
+AdvancedHumanAutoTyper.exe /target "Notepad" /text "Hello from agent" /speed 120 /error 2 /background 0 /start
+
 ```
 
 Switches:
